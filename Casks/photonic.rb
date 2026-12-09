@@ -1,6 +1,6 @@
 cask "photonic" do
-  version "3.1.0"
-  sha256 "b75d155af67732ca3372f99c07b4f8ee5fa7f0c26a1369c0198477c3b5e99fee"
+  version "3.2.0"
+  sha256 "9609e7dbc2f123c02a6932b596a45d1a8d048098782d3f04027346f0b6b5d315"
 
   url "https://github.com/wenLiangcan/Photonic/releases/download/v#{version}/Photonic-#{version}.dmg"
   name "Photonic"
